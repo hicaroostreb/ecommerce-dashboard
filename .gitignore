@@ -22,7 +22,7 @@ ENV/
 # ===========================
 # Dados e Volumes Docker
 # ===========================
-data/
+raw-data/
 *.csv
 mysql_data/
 
